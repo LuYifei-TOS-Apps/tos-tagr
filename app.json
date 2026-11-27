@@ -1,7 +1,7 @@
 {
   "id": "tagr",
-  "recipe": "tagr-v1",
-  "version": "1.18.0.1",
+  "recipe": "tagr-v2",
+  "version": "1.18.0.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-tagr#readme",
   "official": "https://github.com/suitux/Tagr",
@@ -13,21 +13,21 @@
       "auth": "suitux and contributors",
       "descript": "Browse a local music library and write metadata and artwork back into its audio files.",
       "important": "Use port 19201 on a trusted network. Retrieve the generated administrator password from the container console.",
-      "release_note": "Initial TOS package for Tagr 1.18.0."
+      "release_note": "Run credential setup, database migrations and the Tagr server as UID 1000."
     },
     "zh-cn": {
       "name": "Tagr",
       "auth": "suitux 与贡献者",
       "descript": "浏览本地音乐库，并将元数据和封面写回音频文件。",
       "important": "请在可信网络使用 19201 端口，从容器控制台读取首次生成的管理员密码。",
-      "release_note": "首次发布 Tagr 1.18.0 的 TOS 安装包。"
+      "release_note": "凭据初始化、数据库迁移和 Tagr 服务均以 UID 1000 运行。"
     },
     "zh-hk": {
       "name": "Tagr",
       "auth": "suitux 與貢獻者",
       "descript": "瀏覽本機音樂庫，並將中繼資料和封面寫回音訊檔案。",
       "important": "請於可信網絡使用 19201 連接埠，從容器控制台讀取首次產生的管理員密碼。",
-      "release_note": "首次發佈 Tagr 1.18.0 的 TOS 安裝套件。"
+      "release_note": "憑證初始化、資料庫遷移和 Tagr 服務均以 UID 1000 執行。"
     }
   }
 }
